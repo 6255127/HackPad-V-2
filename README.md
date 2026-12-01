@@ -25,11 +25,14 @@ It has a clear cover so you can see the LEDs. It's pretty thick, and that's beca
 
 ![](https://fabricate.hackclub-assets.com/3c85a27e2e630f88a066f75f1251cd7a7d2b05fcd72d1b0a32158318efd7364b/image-png/Screenshot%202026-11-26%20091134.png)
 ![](https://fabricate.hackclub-assets.com/2ad2392b0397a6a2642e16e026b9ce3c3f5ca764eb4903460981123ccfc253e7/image-png/Screenshot%202026-11-26%20091116.png)
-
+link TO ONSHAPE DOUCUMENT  ↓
+ https://cad.onshape.com/documents/a1258abe7835c1d99e1839d4/w/b420b62693a018b47ee69c82/e/7b37c16767227e3b783a082b
 ## Firmware
 
 The firmware is basic, and AI helped write it. It sends keys over Bluetooth and USB, and drives the LEDs and screen.
 
-## Status
+## BOM
+<img width="1079" height="404" alt="image" src="https://github.com/user-attachments/assets/5895dcfa-e7b9-4063-a539-0932e7954c99" />
 
-Design is finished and I think it's ready to ship. The full build log is in [journal.md](journal.md).
+
+
