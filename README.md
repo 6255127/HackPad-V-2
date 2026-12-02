@@ -32,7 +32,28 @@ link TO ONSHAPE DOUCUMENT  ↓
 The firmware is basic, and AI helped write it. It sends keys over Bluetooth and USB, and drives the LEDs and screen.
 
 ## BOM
-<img width="1079" height="404" alt="image" src="https://github.com/user-attachments/assets/5895dcfa-e7b9-4063-a539-0932e7954c99" />
+# Hackpad BOM
 
+| # | Part | Qty | Unit Price (USD) | Line Total (USD) | Link |
+|---|---|---|---|---|---|
+| 1 | Seeed XIAO nRF52840 (not Sense) | 1 | $10.50 | $10.50 | [link](https://www.desertcart.ae/products/416219032-xiao-nrf52840) |
+| 2 | Kailh Choc v1 low-profile switch | 9 | $0.60 | $5.40 | [link](https://keeb.io/products/kailh-choc-low-profile-switches-v1) |
+| 3 | Choc MBK blank keycaps 1u (pack of 10) | 1 | $4.25 | $4.25 | [link](https://splitkb.com/products/blank-mbk-choc-low-profile-keycaps) |
+| 4 | 1N4148W diode SOD-123 | 9 | $0.02 | $0.18 | [link](https://www.lcsc.com/product-detail/C83528.html) |
+| 5 | SK6812 MINI-E LED | 5 | $0.05 | $0.25 | [link](https://www.lcsc.com/product-detail/C5149201.html) |
+| 6 | EC11 rotary encoder + knob | 1 | $2.98 | $2.98 | [link](https://keeb.io/collections/foldkb/products/rotary-encoder-ec11) |
+| 7 | 2.42in OLED SSD1309 128x64 (Waveshare) | 1 | $12.99 | $12.99 | [link](https://www.waveshare.com/product/2.42inch-oled-module.htm) |
+| 8 | LiPo 3.7V 500mAh protected, JST-PH plug | 1 | $7.95 | $7.95 | [link](https://adafruit.com/products/1578) |
+| 9 | SMD slide switch (PCM12 type) | 1 | $0.15 | $0.15 | [link](https://www.lcsc.com/search?q=PCM12) |
+| 10 | Capacitor 100nF 0805 | 5 | $0.01 | $0.05 | [link](https://www.lcsc.com/search?q=100nF%200805) |
+| 11 | Capacitor 10uF 0805 | 1 | $0.03 | $0.03 | [link](https://www.lcsc.com/search?q=10uF%200805) |
+| 12 | Resistor 330 ohm 0805 | 1 | $0.01 | $0.01 | [link](https://www.lcsc.com/search?q=330R%200805) |
+| 13 | Resistor 4.7k 0805 | 2 | $0.01 | $0.02 | [link](https://www.lcsc.com/search?q=4.7k%200805) |
+| 14 | Custom PCB (5 pcs) incl. shipping to Qatar | 1 | $20.00 | $20.00 | [link](https://jlcpcb.com) |
+| 15 | JST-PH SMD socket for battery | 1 | $0.20 | $0.20 | [link](https://www.lcsc.com/search?q=JST%20PH%202pin%20SMD) |
+| 16 | Pin header 2.54mm | 1 | $0.10 | $0.10 | [link](https://www.lcsc.com/search?q=pin%20header%202.54mm) |
+| 17 | M2 screws, standoffs, nuts kit | 1 | $3.00 | $3.00 | [link](https://www.aliexpress.com/w/wholesale-M2-standoff-screw-kit.html) |
+| 18 | Case (3D printed filament or print service) | 1 | $3.00 | $3.00 | [link](https://qatar.jazp.com/qa-en/arduino) |
+| | **TOTAL** | | | **$71.06** | |
 
 
